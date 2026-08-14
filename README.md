@@ -1,5 +1,4 @@
 <h1 align="center">📦 Git Essentials — Guia Completo</h1>
-
 <p align="center">
 Guia completo de Git e GitHub: conceitos, comandos essenciais, fluxo de trabalho e boas práticas.
 </p>
@@ -45,3 +44,17 @@ Para referência rápida, acesse o [cheatsheet.md](cheatsheet.md).
 ---
 
 <p align="center"><i>Material didático desenvolvido como Professor de Programação, Informática e Robótica.</i></p>
+
+## ⭐ Gostou do projeto?
+
+Se este guia te ajudou, deixe uma **estrela** — isso ajuda outros estudantes e desenvolvedores a encontrarem o repositório.
+
+### 🔗 Outros projetos relacionados
+
+🤖 [Nano Web Agent](https://github.com/Eduardo00073/nano-web-agent) — agente de IA autônomo para navegadores web.
+
+🌐 [HTML/CSS Fundamentos](https://github.com/Eduardo00073/html-css-fundamentos) — fundamentos de HTML5 e CSS3 moderno.
+
+### 🤝 Quer contribuir?
+
+Dê uma olhada no [CONTRIBUTING.md](CONTRIBUTING.md) e nas issues marcadas como `good first issue`. Sugestões de comandos ou tópicos que faltam são muito bem-vindas.
